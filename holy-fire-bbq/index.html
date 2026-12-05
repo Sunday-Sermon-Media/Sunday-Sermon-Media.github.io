@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120a08">
+  <meta name="description" content="Holy Fire BBQ Co. in Nevada, Missouri. Grand opening Wednesday, December 16, 2026 at 4 PM. 127 E Cherry St.">
+  <title>Holy Fire BBQ Co. | Nevada, Missouri</title>
+  <link rel="icon" href="img/icon.jpg" type="image/jpeg">
+  <style>
+    @font-face {
+      font-family: "Oswald";
+      src: url("fonts/oswald.woff") format("woff");
+      font-weight: 200 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Source Sans";
+      src: url("fonts/source-sans.woff") format("woff");
+      font-weight: 200 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Source Sans";
+      src: url("fonts/source-sans-italic.woff") format("woff");
+      font-weight: 200 700;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #120a08;
+      --bg-2: #1a100c;
+      --card: #231510;
+      --cream: #f6ead4;
+      --cream-dim: #d4c0a0;
+      --ember: #e85d04;
+      --flame: #ff7a1a;
+      --gold: #e0b14b;
+      --char: #0c0706;
+      --line: rgba(224, 177, 75, 0.28);
+      --display: "Oswald", "Arial Narrow", "Segoe UI", sans-serif;
+      --body: "Source Sans", "Segoe UI", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--body);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--gold); }
+    a:hover { color: var(--flame); }
+    .skip {
+      position: absolute; left: -999px; top: 0;
+    }
+    .skip:focus {
+      left: 1rem; top: 1rem; z-index: 10;
+      background: var(--gold); color: var(--char);
+      padding: .5rem .75rem;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    /* Header / hero */
+    header.hero {
+      padding: 1.25rem 0 2.5rem;
+      text-align: center;
+    }
+    .logo {
+      width: min(520px, 92%);
+      margin: 0 auto 1.4rem;
+      filter: drop-shadow(0 8px 28px rgba(232, 93, 4, 0.28));
+    }
+    .kicker {
+      font-family: var(--display);
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-size: .8rem;
+      margin-bottom: .35rem;
+    }
+    .opening-date {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(1.7rem, 6.4vw, 2.6rem);
+      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+      color: var(--cream);
+    }
+    .opening-date span {
+      display: block;
+      font-weight: 500;
+      font-size: .55em;
+      letter-spacing: .08em;
+      color: var(--flame);
+      margin-top: .35rem;
+    }
+    .addr {
+      margin-top: 1rem;
+      font-size: 1.05rem;
+      color: var(--cream-dim);
+    }
+    .addr a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+    .addr a:hover { color: var(--gold); border-color: var(--gold); }
+    .hero-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      justify-content: center;
+      margin-top: 1.4rem;
+    }
+
+    .btn {
+      display: inline-block;
+      font-family: var(--display);
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: .92rem;
+      padding: .7rem 1.15rem;
+      border-radius: 2px;
+      border: 1px solid transparent;
+      line-height: 1.2;
+    }
+    .btn-primary {
+      background: var(--ember);
+      color: #fff8ee;
+    }
+    .btn-primary:hover { background: var(--flame); color: #fff; }
+    .btn-ghost {
+      background: transparent;
+      color: var(--cream);
+      border-color: var(--line);
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+    section { padding: 2.5rem 0; }
+    section + section { border-top: 1px solid var(--line); }
+    h2 {
+      font-family: var(--display);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-size: clamp(1.4rem, 4vw, 1.85rem);
+      margin-bottom: .75rem;
+      text-align: center;
+    }
+    .lede {
+      text-align: center;
+      color: var(--cream-dim);
+      max-width: 36rem;
+      margin: 0 auto 1.6rem;
+    }
+
+    /* Tagline */
+    .about {
+      display: grid;
+      gap: 1.4rem;
+      align-items: center;
+    }
+    @media (min-width: 720px) {
+      .about { grid-template-columns: 1fr 1.15fr; gap: 2.2rem; }
+    }
+    .about img {
+      width: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+      aspect-ratio: 1 / 1;
+    }
+    .quote {
+      font-family: var(--body);
+      font-style: italic;
+      font-size: clamp(1.15rem, 3vw, 1.4rem);
+      line-height: 1.45;
+      color: var(--cream);
+    }
+    .quote::before { content: "“"; color: var(--gold); }
+    .quote::after { content: "”"; color: var(--gold); }
+    .about-note {
+      margin-top: 1rem;
+      color: var(--cream-dim);
+      font-size: .98rem;
+    }
+
+    /* Menu grid */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .75rem;
+    }
+    @media (min-width: 800px) {
+      .grid { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    }
+    .card {
+      background: var(--card);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .card figcaption {
+      padding: .65rem .7rem .8rem;
+    }
+    .card h3 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: 1rem;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+    .card p {
+      color: var(--cream-dim);
+      font-size: .88rem;
+      margin-top: .15rem;
+    }
+
+    /* Hours */
+    .hours-card {
+      background: var(--cream);
+      color: var(--char);
+      border-radius: 4px;
+      padding: 1.6rem 1.2rem 1.3rem;
+      max-width: 420px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .hours-card .brand {
+      font-family: var(--display);
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: 1.15rem;
+    }
+    .hours-card .brand em {
+      font-style: italic;
+      font-family: var(--body);
+      font-weight: 600;
+      letter-spacing: 0;
+      text-transform: none;
+      font-size: 1.05rem;
+    }
+    .hours-card h2 {
+      background: var(--char);
+      color: var(--cream);
+      display: inline-block;
+      padding: .25rem .7rem;
+      font-size: .95rem;
+      margin: .85rem 0 1rem;
+    }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--display);
+      font-size: 1.05rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .hours-table th { text-align: left; font-weight: 500; padding: .28rem 0; }
+    .hours-table td { text-align: right; font-weight: 600; padding: .28rem 0; }
+    .hours-table tr.open td { color: #9a2b0a; }
+    .sold-out {
+      margin-top: 1rem;
+      padding-top: .7rem;
+      border-top: 1px solid #c9b28a;
+      font-family: var(--body);
+      font-style: italic;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    /* Catering */
+    .prices {
+      display: grid;
+      gap: .75rem;
+      margin: 0 auto 1.4rem;
+      max-width: 640px;
+    }
+    @media (min-width: 640px) {
+      .prices { grid-template-columns: 1fr 1fr; }
+    }
+    .price {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 1.1rem 1.1rem 1.15rem;
+      text-align: center;
+    }
+    .price h3 {
+      font-family: var(--display);
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      font-weight: 500;
+      font-size: 1.05rem;
+      margin-bottom: .35rem;
+    }
+    .price .amt {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.7rem;
+      color: var(--gold);
+      line-height: 1.1;
+    }
+    .price .amt small {
+      font-size: .5em;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+      font-weight: 500;
+    }
+    .price p { color: var(--cream-dim); font-size: .95rem; margin-top: .3rem; }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      justify-content: center;
+    }
+
+    /* Gifts + visit */
+    .split {
+      display: grid;
+      gap: 1.4rem;
+      align-items: center;
+    }
+    @media (min-width: 720px) {
+      .split { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    }
+    .split img { width: 100%; border-radius: 4px; }
+    .split .copy { text-align: left; }
+    .split .copy h2 { text-align: left; }
+    .split .copy p { color: var(--cream-dim); margin-bottom: .8rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.4rem 0 2rem;
+      text-align: center;
+      color: var(--cream-dim);
+      font-size: .88rem;
+    }
+    footer p + p { margin-top: .35rem; }
+    footer .credit { color: #8a7a66; font-size: .8rem; margin-top: .8rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#menu">Skip to menu</a>
+
+  <header class="hero wrap">
+    <img class="logo" src="img/logo.jpg" width="1000" height="740" alt="Holy Fire BBQ LLC logo, a wooden cross in flame over crossed grill tools">
+    <p class="kicker">Grand opening</p>
+    <p class="opening-date">Wednesday, December 16<span>4 PM</span></p>
+    <p class="addr">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=127+E+Cherry+St%2C+Nevada%2C+MO+64772" target="_blank" rel="noopener">127 E Cherry St., Nevada, MO 64772</a>
+    </p>
+    <div class="hero-nav">
+      <a class="btn btn-primary" href="#catering">Christmas catering</a>
+      <a class="btn btn-ghost" href="#hours">Hours</a>
+      <a class="btn btn-ghost" href="#menu">What we smoke</a>
+    </div>
+  </header>
+
+  <section class="wrap" id="about">
+    <div class="about">
+      <img src="img/owner.jpg" width="800" height="797" alt="The pitmaster in a red apron with a sliced brisket and the Holy Fire smoker">
+      <div>
+        <p class="quote">We serve excellent food while reflecting Christ through generosity, integrity, and love.</p>
+        <p class="about-note">Holy Fire BBQ Co. is a Christian-run barbecue shop opening in downtown Nevada. Come see us at 127 E Cherry Street.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="menu">
+    <h2>What we smoke</h2>
+    <p class="lede">Here is some of the food you’ll see from our pit. Ask about today’s menu when you come in — items can sell out.</p>
+    <div class="grid">
+      <figure class="card">
+        <img src="img/brisket.jpg" width="640" height="800" alt="Sliced brisket with a smoke ring, held over the cutting board">
+        <figcaption>
+          <h3>Brisket</h3>
+          <p>Sliced or chopped</p>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/turkey.jpg" width="640" height="800" alt="Sliced smoked turkey in a pan, topped with gravy">
+        <figcaption>
+          <h3>Smoked turkey</h3>
+          <p>With gravy</p>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/mac.jpg" width="640" height="800" alt="Cup of smoked mac and cheese topped with chopped barbecue">
+        <figcaption>
+          <h3>Smoked mac n cheese</h3>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/ribs.jpg" width="640" height="800" alt="Rack of glazed smoked ribs">
+        <figcaption>
+          <h3>Ribs</h3>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/burnt-ends.jpg" width="640" height="800" alt="Chopped burnt ends on a plate">
+        <figcaption>
+          <h3>Burnt ends</h3>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/loaded-fries.jpg" width="640" height="800" alt="Loaded waffle fries with cheese, sauce, sour cream, and green onion">
+        <figcaption>
+          <h3>Loaded fries &amp; nachos</h3>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/jalapenos.jpg" width="640" height="800" alt="Bacon-wrapped stuffed jalapeños in a paper tray">
+        <figcaption>
+          <h3>Bacon-wrapped stuffed jalapeños</h3>
+        </figcaption>
+      </figure>
+      <figure class="card">
+        <img src="img/cobbler.jpg" width="640" height="800" alt="Pan of fruit cobbler with a golden crumb topping">
+        <figcaption>
+          <h3>Cobbler / crumb cake</h3>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="hours">
+    <div class="hours-card">
+      <p class="brand">Holy Fire <em>BBQ Co.</em></p>
+      <h2>Hours of operation</h2>
+      <table class="hours-table">
+        <tbody>
+          <tr><th>Monday</th><td>Closed</td></tr>
+          <tr><th>Tuesday</th><td>Closed</td></tr>
+          <tr class="open"><th>Wednesday</th><td>4 PM – 8 PM</td></tr>
+          <tr class="open"><th>Thursday</th><td>4 PM – 8 PM</td></tr>
+          <tr class="open"><th>Friday</th><td>4 PM – 8 PM</td></tr>
+          <tr><th>Saturday</th><td>Closed</td></tr>
+          <tr><th>Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+      <p class="sold-out">— Or sold out —</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="catering">
+    <h2>Christmas catering</h2>
+    <p class="lede">Preorder only. Catering depends on enough orders, so please get in touch if you’d like to reserve food for Christmas.</p>
+    <div class="prices">
+      <article class="price">
+        <h3>Turkey &amp; brisket</h3>
+        <p class="amt">$15 <small>per person</small></p>
+      </article>
+      <article class="price">
+        <h3>Smoked mac n cheese</h3>
+        <p class="amt">$45 <small>per pan</small></p>
+        <p>Feeds 15–20</p>
+      </article>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:holyfirebbqco@hotmail.com?subject=Christmas%20catering%20preorder&amp;body=Hello%20Holy%20Fire%20BBQ%2C%0A%0AI%27d%20like%20to%20preorder%20Christmas%20catering.%0A%0AName%3A%20%0APhone%3A%20%0AItems%3A%20%0AQuantity%3A%20%0APickup%20date%2Ftime%3A%20%0A%0AThank%20you.%0A">Request a preorder</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/messages/t/61586655883730" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+  </section>
+
+  <section class="wrap" id="gifts">
+    <div class="split">
+      <img src="img/gift-certificates.jpg" width="640" height="800" alt="Printed Holy Fire BBQ Co. gift certificates">
+      <div class="copy">
+        <h2>Gift certificates</h2>
+        <p>Gift certificates are available if you want to send someone a meal from Holy Fire BBQ. Message us on Facebook or email to ask about them.</p>
+        <div class="cta-row" style="justify-content:flex-start">
+          <a class="btn btn-ghost" href="https://www.facebook.com/messages/t/61586655883730" target="_blank" rel="noopener">Ask on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="visit">
+    <div class="split">
+      <div class="copy">
+        <h2>Find us</h2>
+        <p>127 E Cherry St.<br>Nevada, MO 64772</p>
+        <p>We open Wednesday, December 16 at 4 PM. Then we’re here Wednesday through Friday, 4 to 8 PM, or until we sell out.</p>
+        <div class="cta-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=127+E+Cherry+St%2C+Nevada%2C+MO+64772" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+      </div>
+      <img src="img/storefront.jpg" width="740" height="1000" alt="Holy Fire BBQ Co. storefront on East Cherry Street, with the shop windows and painted logo">
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>Holy Fire BBQ Co. · 127 E Cherry St., Nevada, MO 64772</p>
+      <p><a href="mailto:holyfirebbqco@hotmail.com">holyfirebbqco@hotmail.com</a>
+        · <a href="https://www.facebook.com/profile.php?id=61586655883730" target="_blank" rel="noopener">Facebook</a></p>
+      <p class="credit">Sample site made by Sunday Sermon Media</p>
+    </div>
+  </footer>
+</body>
+</html>

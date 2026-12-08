@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Answers for pastors: what Sunday Sermon Media costs, how it works, what we need from your church, and what&#x27;s included. Sermon videos, shorts and websites for small-town churches.">
+<title>Questions Pastors Ask | Sunday Sermon Media</title>
+<link rel="canonical" href="https://sunday-sermon-media.github.io/questions.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Questions Pastors Ask | Sunday Sermon Media">
+<meta property="og:description" content="Answers for pastors: what Sunday Sermon Media costs, how it works, what we need from your church, and what&#x27;s included. Sermon videos, shorts and websites for small-town churches.">
+<meta property="og:url" content="https://sunday-sermon-media.github.io/questions.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;1,8..144,400;1,8..144,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F7F3EB;
+    --paper-deep: #EDE6D8;
+    --surface: #FFFcf7;
+    --ink: #1C1914;
+    --ink-soft: #3A342C;
+    --muted: #6B6458;
+    --brand: #1F4E5F;
+    --brand-deep: #163944;
+    --gold: #D4B56A;
+    --gold-deep: #8A6A22;
+    --gold-btn: #C9A24C;
+    --clay: #C8553D;
+    --line: rgba(28, 25, 20, 0.12);
+    --line-strong: rgba(28, 25, 20, 0.2);
+    --display: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+    --sans: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-padding-top: 4.5rem; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink-soft);
+    line-height: 1.65;
+    background: var(--paper);
+    font-size: 1.05rem;
+    font-weight: 400;
+    transition: opacity 0.35s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+  body.is-fading { opacity: 0; }
+  h1, h2, h3, .pull-quote, .price, .step-num {
+    font-family: var(--display);
+    font-optical-sizing: auto;
+    color: var(--ink);
+  }
+  a { color: var(--brand); }
+  a:focus-visible, .btn:focus-visible, .btn-outline:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 3px;
+  }
+
+  header {
+    background: rgba(247, 243, 235, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: var(--ink);
+    text-align: left;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    border-bottom: 1px solid var(--line);
+  }
+  header::before {
+    content: "";
+    display: block;
+    height: 3px;
+    background: var(--gold-deep);
+  }
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 6%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  header h1 {
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.2rem;
+  }
+  .header-switch {
+    display: inline-block;
+    color: var(--brand);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(31, 78, 95, 0.35);
+    padding-bottom: 0.08rem;
+    white-space: nowrap;
+  }
+  .header-switch:hover { border-bottom-color: var(--brand); color: var(--brand-deep); }
+
+  .hero {
+    background: var(--paper);
+    color: var(--ink);
+    text-align: left;
+    padding: 4.6rem 6% 4.2rem;
+  }
+  .hero-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 4rem;
+    align-items: end;
+  }
+  .hero h2 {
+    font-size: clamp(2.15rem, 4.5vw, 3.35rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin: 0 0 1.2rem;
+    max-width: 22ch;
+  }
+  .hero p {
+    font-size: 1.16rem;
+    max-width: 36rem;
+    margin: 0 0 1.15rem;
+    color: var(--ink-soft);
+  }
+  .hero-note { font-weight: 600; color: var(--ink); }
+  .hero-actions { margin: 0.35rem 0 0; }
+  .hero-actions .btn { margin: 0 0.7rem 0.55rem 0; }
+  .pull-quote {
+    margin: 0;
+    font-style: italic;
+    font-size: 1.28rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    border-left: 2px solid var(--clay);
+    padding: 0.15rem 0 0.15rem 1.4rem;
+    text-align: left;
+  }
+  .pull-quote cite {
+    display: block;
+    margin-top: 1rem;
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--clay);
+  }
+
+  section { padding: 4.5rem 6%; max-width: 1120px; margin: 0 auto; }
+  section h2 {
+    text-align: left;
+    color: var(--ink);
+    font-size: clamp(1.85rem, 3vw, 2.45rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 0.65rem;
+  }
+  .lead {
+    text-align: left;
+    color: var(--muted);
+    margin-bottom: 2.1rem;
+    max-width: 38rem;
+    font-size: 1.08rem;
+  }
+  .work-label {
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    margin: 0 0 0.4rem;
+  }
+  .work-title {
+    font-family: var(--display);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--ink);
+    text-align: left;
+    margin: 0 0 1rem;
+  }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+  .features {
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--line-strong);
+    border-left: 1px solid var(--line-strong);
+  }
+  .features .card {
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    border-right: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
+    padding: 1.7rem 1.45rem 1.8rem;
+  }
+  .card { background: var(--surface); padding: 1.5rem 1.45rem 1.6rem; border-radius: 0; box-shadow: none; }
+  .card h3 {
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 1.28rem;
+    margin-bottom: 0.45rem;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+  }
+  .card ul { margin: 0.85rem 0 0 1.1rem; }
+  .card li { margin-bottom: 0.35rem; }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    text-align: left;
+    margin-top: 2.4rem;
+  }
+  .step {
+    background: transparent;
+    padding: 0 2.1rem 0 0;
+    border-radius: 0;
+    border-right: 1px solid var(--line-strong);
+  }
+  .step:last-child { border-right: 0; padding-right: 0; }
+  .step + .step { padding-left: 2.1rem; }
+  .step-num {
+    display: block;
+    background: none;
+    color: var(--brand);
+    width: auto;
+    height: auto;
+    line-height: 1;
+    border-radius: 0;
+    font-weight: 500;
+    font-size: 2.7rem;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.7rem;
+  }
+  .step h3 {
+    font-size: 1.28rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  .price {
+    font-size: 2.55rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--ink);
+    margin: 0.4rem 0 0.8rem;
+  }
+  .price-period {
+    font-family: var(--sans);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  .full-width { background: var(--surface); }
+  .band-soft { background: var(--paper-deep); }
+  .band-ink { background: var(--brand); color: #F4EFE6; }
+  .band-ink h2, .band-ink .card h3 { color: #FFFcf7; }
+  .band-ink .lead { color: rgba(247, 243, 235, 0.84); }
+  .band-ink .lead strong { color: #FFFcf7; }
+  .band-ink .price { color: #FFFcf7; }
+  .band-ink .price-period { color: rgba(247, 243, 235, 0.75); }
+  .band-ink .card {
+    background: transparent;
+    border: 1px solid rgba(247, 243, 235, 0.2);
+    color: #F4EFE6;
+  }
+  .band-ink .card-featured {
+    background: var(--paper);
+    color: var(--ink-soft);
+    border-color: var(--paper);
+  }
+  .band-ink .card-featured h3,
+  .band-ink .card-featured .price { color: var(--ink); }
+  .band-ink .card-featured .price-period { color: var(--muted); }
+  .band-ink .callout { border-top-color: rgba(212, 181, 106, 0.45); }
+  .band-ink .callout h3 { color: var(--gold); }
+  .band-ink .callout p { color: #F4EFE6; }
+  .band-ink .btn-outline { color: #FFFcf7; border-color: var(--gold); }
+  .band-ink .btn-outline:hover { background: rgba(212, 181, 106, 0.14); color: #FFFcf7; }
+  .card-featured { box-shadow: inset 0 3px 0 var(--gold-deep); }
+
+  .video-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 0;
+    margin: 0.4rem 0 1rem;
+    border: 1px solid var(--line-strong);
+    background: #111;
+  }
+  .video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+  .work-link { margin: 0 0 2.2rem; }
+  .shorts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-top: 0.5rem;
+  }
+  .short-card {
+    background: transparent;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: none;
+    text-decoration: none;
+    color: inherit;
+  }
+  .short-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--line-strong);
+  }
+  .short-card p {
+    padding: 0.65rem 0 0;
+    font-family: var(--display);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ink);
+    text-align: left;
+    line-height: 1.3;
+  }
+  .short-card:hover img { opacity: 0.86; }
+
+  .faq-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--line-strong);
+  }
+  .faq-grid .card {
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 1.45rem 1.4rem 1.5rem 0;
+  }
+
+  .who-section .lead {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 38rem;
+    text-align: left;
+  }
+
+  .measure { max-width: 38rem; margin: 1.35rem 0 0; text-align: left; }
+  .measure-muted { color: var(--muted); }
+  .cta-row { margin-top: 1.6rem; }
+  .contact-letter {
+    text-align: left;
+    max-width: 28rem;
+  }
+  .contact-letter p { margin-bottom: 0.3rem; }
+  .work-cta { margin: 0 0 2.4rem; }
+
+  footer {
+    background: var(--brand-deep);
+    color: #EDE6D8;
+    text-align: left;
+    padding: 2.4rem 6% 2.6rem;
+    font-size: 0.95rem;
+  }
+  .footer-inner { max-width: 1120px; margin: 0 auto; }
+  footer .tagline {
+    margin-top: 0.45rem;
+    font-family: var(--display);
+    font-style: italic;
+    color: var(--gold);
+    opacity: 1;
+  }
+
+  .btn {
+    display: inline-block;
+    background: var(--gold-btn);
+    color: var(--ink);
+    padding: 0.82rem 1.45rem;
+    border-radius: 2px;
+    font-weight: 600;
+    font-family: var(--sans);
+    margin-top: 1rem;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    transition: background 0.2s ease, transform 0.2s var(--ease);
+  }
+  .btn:hover { background: #d4af55; }
+  .btn-outline {
+    display: inline-block;
+    background: transparent;
+    border: 1.5px solid var(--gold-deep);
+    color: var(--ink);
+    padding: 0.48rem 1rem;
+    border-radius: 2px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin-top: 0.75rem;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s ease;
+  }
+  .btn-outline:hover { background: rgba(138, 106, 34, 0.1); }
+  .hero .btn-outline { color: var(--ink); }
+
+  .callout {
+    max-width: none;
+    margin: 2.4rem 0 0;
+    padding: 1.4rem 0 0;
+    text-align: left;
+    border: none;
+    border-top: 1px solid var(--line-strong);
+    background: transparent;
+    border-radius: 0;
+  }
+  .callout h3 {
+    font-family: var(--display);
+    color: var(--ink);
+    font-size: 1.28rem;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.015em;
+  }
+  .callout p {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 0;
+    max-width: 36rem;
+  }
+  .callout-hero {
+    max-width: 1120px;
+    margin: 3rem auto 0;
+    background: transparent;
+    border: none;
+    border-top: 1px solid var(--line-strong);
+  }
+  .callout-hero h3 { color: var(--ink); }
+  .callout-hero p { color: var(--ink-soft); font-size: 1rem; }
+  .hero-aside {
+    border-left: 2px solid var(--gold-deep);
+    padding: 0.2rem 0 0.2rem 1.4rem;
+    margin: 0;
+    align-self: end;
+  }
+  .hero-aside.callout { border-top: 0; padding-top: 0.2rem; margin-top: 0; }
+
+  html:not([data-mode="business"]) .biz-only { display: none !important; }
+  html[data-mode="business"] .church-only { display: none !important; }
+
+  .js-anim .reveal {
+    opacity: 0;
+    transform: translateY(1.15rem);
+    transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+  }
+  .js-anim .reveal.is-in { opacity: 1; transform: none; }
+  .js-anim .steps .step { opacity: 0; transform: translateY(1.15rem); transition: opacity 0.75s var(--ease), transform 0.75s var(--ease); }
+  .js-anim .steps.is-in .step { opacity: 1; transform: none; }
+  .js-anim .steps.is-in .step:nth-child(2) { transition-delay: 0.1s; }
+  .js-anim .steps.is-in .step:nth-child(3) { transition-delay: 0.2s; }
+  .js-anim .features .card,
+  .js-anim .faq-grid .card,
+  .js-anim .grid .card,
+  .js-anim .shorts-grid .short-card {
+    opacity: 0;
+    transform: translateY(0.9rem);
+    transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  }
+  .js-anim .features.is-in .card,
+  .js-anim .faq-grid.is-in .card,
+  .js-anim .grid.is-in .card,
+  .js-anim .shorts-grid.is-in .short-card { opacity: 1; transform: none; }
+  .js-anim .features.is-in .card:nth-child(2),
+  .js-anim .faq-grid.is-in .card:nth-child(2),
+  .js-anim .grid.is-in .card:nth-child(2),
+  .js-anim .shorts-grid.is-in .short-card:nth-child(2) { transition-delay: 0.08s; }
+  .js-anim .features.is-in .card:nth-child(3),
+  .js-anim .faq-grid.is-in .card:nth-child(3),
+  .js-anim .grid.is-in .card:nth-child(3),
+  .js-anim .shorts-grid.is-in .short-card:nth-child(3) { transition-delay: 0.16s; }
+  .js-anim .features.is-in .card:nth-child(4),
+  .js-anim .faq-grid.is-in .card:nth-child(4),
+  .js-anim .grid.is-in .card:nth-child(4),
+  .js-anim .shorts-grid.is-in .short-card:nth-child(4) { transition-delay: 0.24s; }
+
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 2.2rem; }
+    .hero-aside { align-self: stretch; border-left: 0; padding: 1.4rem 0 0; border-top: 1px solid var(--line-strong); }
+    .hero-aside.callout { padding-top: 1.4rem; }
+    .shorts-grid { grid-template-columns: repeat(2, 1fr); }
+    .steps { grid-template-columns: 1fr; }
+    .step, .step + .step { padding: 1.35rem 0; border-right: 0; border-bottom: 1px solid var(--line); }
+    .step:first-child { padding-top: 0; }
+    .step:last-child { border-bottom: 0; padding-bottom: 0; }
+  }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 2.05rem; max-width: none; }
+    .hero { padding: 2.6rem 5.5% 2.6rem; }
+    .header-inner, section, footer { padding-left: 5.5%; padding-right: 5.5%; }
+    section { padding-top: 3.1rem; padding-bottom: 3.1rem; }
+    header h1 { font-size: 1.22rem; }
+    .hero-actions .btn { display: block; width: 100%; text-align: center; margin: 0 0 0.6rem; }
+    .features { border-left: 0; grid-template-columns: 1fr; }
+    .features .card { border-right: 0; padding-left: 0; padding-right: 0; }
+    .faq-grid { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    body { transition: none; }
+    .js-anim .reveal,
+    .js-anim .steps .step,
+    .js-anim .features .card,
+    .js-anim .faq-grid .card,
+    .js-anim .grid .card,
+    .js-anim .shorts-grid .short-card {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+<style>
+  .header-links { display: flex; gap: 1.25rem; align-items: center; }
+  .brand a { color: inherit; text-decoration: none; }
+  .brand-name {
+    font-family: var(--display);
+    color: var(--ink);
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .q-hero { padding: 3.6rem 6% 2.4rem; }
+  .q-hero h1 {
+    font-size: clamp(2.15rem, 4.5vw, 3.1rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    margin: 0 0 1rem;
+  }
+  .q-hero p { font-size: 1.16rem; max-width: 40rem; color: var(--ink-soft); }
+  .q-hero .hero-actions { margin-top: 1rem; }
+  .q-section { padding-top: 1.2rem; }
+  .q-list { max-width: 46rem; border-top: 1px solid var(--line-strong); }
+  .q-item { padding: 1.7rem 0 1.8rem; border-bottom: 1px solid var(--line); }
+  .q-title {
+    font-size: clamp(1.35rem, 2.4vw, 1.6rem);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    margin: 0 0 0.6rem;
+  }
+  .q-answer { font-weight: 600; color: var(--ink); margin: 0 0 0.35rem; }
+  .q-detail { margin: 0; }
+  .q-contact { padding-top: 3.2rem; }
+  footer .footer-links { margin-top: 0.6rem; }
+  footer .footer-links a { color: #EDE6D8; }
+  @media (max-width: 600px) {
+    .q-hero { padding: 2.4rem 5.5% 1.6rem; }
+    .q-hero .hero-actions .btn { display: block; width: 100%; text-align: center; margin: 0 0 0.6rem; }
+    .header-links { gap: 0.9rem; }
+    .brand-name { font-size: 1.22rem; }
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://sunday-sermon-media.github.io/questions.html",
+  "name": "Questions Pastors Ask | Sunday Sermon Media",
+  "about": {
+    "@type": "Organization",
+    "name": "Sunday Sermon Media",
+    "url": "https://sunday-sermon-media.github.io/",
+    "telephone": "+1-417-448-0176",
+    "areaServed": "Small-town churches"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Sunday Sermon Media cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sunday Sermon Media is $80 a month, or $40 a month at our small-church rate, and your first month is free. Both rates get the same full package: website help, a full sermon video, and 4–8 reels or shorts each month. The small-church rate is for churches where $80 is a stretch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the first month really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, your first month with Sunday Sermon Media is free. Send us one recent sermon and we'll make it for you, so you can see the work before you pay anything. We can also make a few free sample clips from one of your recent sermons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a contract?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There's no contract, and you can cancel anytime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does it work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You send us your Sunday sermon, we prepare the videos and website updates, and you approve everything before anything posts. We trim the recording to the sermon and give it a clear title and scripture, cut 4–8 captioned vertical shorts, and keep your church website current."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you need from our church?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Just one recent sermon: a livestream link or a phone recording is enough. Share the YouTube (or other) link after Sunday. A phone livestream works fine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What equipment do we need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "None. A phone livestream works, and we can work with whatever you already use. We work from the livestream or recording your church already makes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to livestream our services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, you don't need a livestream. A phone recording of the sermon works too, and we trim your livestream or recording down to the sermon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you change our pastor's voice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We use your pastor's real voice from the sermon recording. We clean up the real sermon audio with Adobe Podcast Enhance Speech, a free audio tool, so it's easier to hear, but we never replace it with an AI voice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who posts the videos, and where do they go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By default, we send the finished videos to your church, and you post them on your own accounts. The full sermon is ready for YouTube and Facebook, and the shorts are ready for YouTube Shorts, Facebook Reels and TikTok. If you'd like us to post for you, that's an optional add-on, and nothing goes live until you review and approve it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon will we get our videos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually within a few days after Sunday. We aim to have everything ready for the following week."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with small-town churches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sunday Sermon Media works with small-town churches. The $40-a-month small-church rate is there for churches where $80 is a stretch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you build a website for our church?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A simple church website is part of the package, with no setup fee. It includes service times, what to expect, a place for sermons, an online giving button and an events calendar. If you already have a site, we'll move it over free."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can people send prayer requests from our website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every church site we build includes a prayer request form that goes straight to your pastor's email. Each request has a \"keep this private\" option, which marks it for the pastor only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the sermon podcast included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the sermon podcast is free and included. We set up your sermons as a podcast on Spotify and Apple Podcasts at no extra cost. Weekly devotionals and text summaries are included at no extra cost too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you make shorts where our pastor answers a faith question?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When a sermon has a moment where your pastor answers a common faith question, we cut it as an extra short with the question as the on-screen title. It's in addition to your regular weekly shorts, never in place of them."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <p class="brand-name"><a href="/">Sunday Sermon Media</a></p>
+    </div>
+    <nav class="header-links" aria-label="Site">
+      <a class="header-switch" href="/">Home</a>
+      <a class="header-switch" href="/#business">For local businesses</a>
+    </nav>
+  </div>
+</header>
+
+<section class="q-hero">
+  <h1>Questions Pastors Ask</h1>
+  <p>Plain answers about how Sunday Sermon Media helps small-town churches turn Sunday sermons into a full sermon video, captioned shorts and a simple church website.</p>
+  <p class="hero-actions"><a class="btn" href="tel:+14174480176">Call to talk: (417) 448-0176</a> <a class="btn" href="mailto:gospelsharepackage@gmail.com">Email us</a></p>
+</section>
+
+<section class="q-section">
+  <div class="q-list">
+    <div class="q-item">
+      <h2 class="q-title">How much does Sunday Sermon Media cost?</h2>
+      <p class="q-answer">Sunday Sermon Media is $80 a month, or $40 a month at our small-church rate, and your first month is free.</p>
+      <p class="q-detail">Both rates get the same full package: website help, a full sermon video, and 4–8 reels or shorts each month. The small-church rate is for churches where $80 is a stretch.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Is the first month really free?</h2>
+      <p class="q-answer">Yes, your first month with Sunday Sermon Media is free.</p>
+      <p class="q-detail">Send us one recent sermon and we'll make it for you, so you can see the work before you pay anything. We can also make a few free sample clips from one of your recent sermons.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Is there a contract?</h2>
+      <p class="q-answer">No. There's no contract, and you can cancel anytime.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">How does it work?</h2>
+      <p class="q-answer">You send us your Sunday sermon, we prepare the videos and website updates, and you approve everything before anything posts.</p>
+      <p class="q-detail">We trim the recording to the sermon and give it a clear title and scripture, cut 4–8 captioned vertical shorts, and keep your church website current.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">What do you need from our church?</h2>
+      <p class="q-answer">Just one recent sermon: a livestream link or a phone recording is enough.</p>
+      <p class="q-detail">Share the YouTube (or other) link after Sunday. A phone livestream works fine.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">What equipment do we need?</h2>
+      <p class="q-answer">None. A phone livestream works, and we can work with whatever you already use.</p>
+      <p class="q-detail">We work from the livestream or recording your church already makes.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Do we need to livestream our services?</h2>
+      <p class="q-answer">No, you don't need a livestream.</p>
+      <p class="q-detail">A phone recording of the sermon works too, and we trim your livestream or recording down to the sermon.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Will you change our pastor's voice?</h2>
+      <p class="q-answer">No. We use your pastor's real voice from the sermon recording.</p>
+      <p class="q-detail">We clean up the real sermon audio with Adobe Podcast Enhance Speech, a free audio tool, so it's easier to hear, but we never replace it with an AI voice.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Who posts the videos, and where do they go?</h2>
+      <p class="q-answer">By default, we send the finished videos to your church, and you post them on your own accounts.</p>
+      <p class="q-detail">The full sermon is ready for YouTube and Facebook, and the shorts are ready for YouTube Shorts, Facebook Reels and TikTok. If you'd like us to post for you, that's an optional add-on, and nothing goes live until you review and approve it.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">How soon will we get our videos?</h2>
+      <p class="q-answer">Usually within a few days after Sunday.</p>
+      <p class="q-detail">We aim to have everything ready for the following week.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Do you work with small-town churches?</h2>
+      <p class="q-answer">Yes. Sunday Sermon Media works with small-town churches.</p>
+      <p class="q-detail">The $40-a-month small-church rate is there for churches where $80 is a stretch.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Can you build a website for our church?</h2>
+      <p class="q-answer">Yes. A simple church website is part of the package, with no setup fee.</p>
+      <p class="q-detail">It includes service times, what to expect, a place for sermons, an online giving button and an events calendar. If you already have a site, we'll move it over free.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Can people send prayer requests from our website?</h2>
+      <p class="q-answer">Yes. Every church site we build includes a prayer request form that goes straight to your pastor's email.</p>
+      <p class="q-detail">Each request has a "keep this private" option, which marks it for the pastor only.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Is the sermon podcast included?</h2>
+      <p class="q-answer">Yes, the sermon podcast is free and included.</p>
+      <p class="q-detail">We set up your sermons as a podcast on Spotify and Apple Podcasts at no extra cost. Weekly devotionals and text summaries are included at no extra cost too.</p>
+    </div>
+    <div class="q-item">
+      <h2 class="q-title">Can you make shorts where our pastor answers a faith question?</h2>
+      <p class="q-answer">Yes. When a sermon has a moment where your pastor answers a common faith question, we cut it as an extra short with the question as the on-screen title.</p>
+      <p class="q-detail">It's in addition to your regular weekly shorts, never in place of them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="q-contact">
+  <h2>Have another question?</h2>
+  <p class="lead">Reach out and we'll talk about what would help your church most. Your first month is free, with no contract.</p>
+  <div class="contact-letter">
+    <p><strong>Will Thompson</strong><br>
+    Phone: <a href="tel:+14174480176">(417) 448-0176</a><br>
+    Email: <a href="mailto:gospelsharepackage@gmail.com">gospelsharepackage@gmail.com</a></p>
+    <a class="btn" href="mailto:gospelsharepackage@gmail.com">Send a Message</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p>Sunday Sermon Media · Helping small churches share the gospel online</p>
+    <p class="footer-links"><a href="/">Home</a></p>
+    <p class="tagline">Gospel first. Always.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -148,6 +148,21 @@ footer .wrap{display:grid;gap:6px}
 footer b{color:#fff;font-weight:600}
 footer a{color:#cfd2d3}
 
+
+/* narrow phones: keep full number visible in header */
+@media (max-width:480px){
+  .bar{gap:10px}
+  .brand{gap:9px}
+  .mono{width:38px;height:38px;font-size:24px}
+  .brand b{font-size:19px;letter-spacing:.05em}
+  .brand small{display:none}
+  .bar .tel{font-size:21px;flex-shrink:0}
+}
+@media (max-width:359px){
+  .brand b{font-size:18px;letter-spacing:.04em}
+  .bar .tel{font-size:20px}
+}
+
 /* sticky bar (mobile) */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--char);border-top:3px solid var(--lime);padding-bottom:env(safe-area-inset-bottom)}
 .sticky a{display:flex;align-items:center;justify-content:center;min-height:62px;font-family:var(--head);font-weight:700;font-size:23px;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;color:#fff}
@@ -333,7 +348,7 @@ footer a{color:#cfd2d3}
         <div class="rv"><p>&ldquo;Quick and excellent work.&rdquo;</p><cite>William</cite></div>
       </div>
     </div>
-    <p class="rev-link">Read them all on <a href="https://www.facebook.com/profile.php?id=61571031270099" rel="noopener">John&rsquo;s Facebook page</a>.</p>
+    <p class="rev-link">Read them all on <a href="https://www.facebook.com/profile.php?id=61571031270099" rel="noopener">my Facebook page</a>.</p>
   </div>
 </section>
 
@@ -357,7 +372,7 @@ footer a{color:#cfd2d3}
       <div class="ways">
         <a class="way" href="tel:+18166160230"><span class="label">Call</span><strong>816-616-0230</strong></a>
         <a class="way" href="sms:+18166160230"><span class="label">Text</span><strong>816-616-0230</strong></a>
-        <a class="way em" href="mailto:jtconstruction_mo@yahoo.com"><span class="label">Email</span><strong>jtconstruction_mo@yahoo.com</strong></a>
+        <a class="way em" href="mailto:jtconstruction_mo@yahoo.com"><span class="label">Email</span><strong>jtconstruction_mo@<wbr>yahoo.com</strong></a>
         <a class="way" href="https://www.facebook.com/profile.php?id=61571031270099" rel="noopener"><span class="label">Facebook</span><strong>JT Construction</strong></a>
       </div>
     </div>

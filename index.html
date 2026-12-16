@@ -76,7 +76,7 @@
       {
         "@type": "Offer",
         "name": "Small Business Media: Starter",
-        "description": "Simple one-page website. 3 Facebook posts a week.",
+        "description": "Simple one-page website. 3 Facebook posts a week. 2 reels a week.",
         "price": "40",
         "priceCurrency": "USD",
         "priceSpecification": {
@@ -89,25 +89,12 @@
       {
         "@type": "Offer",
         "name": "Small Business Media: Growth",
-        "description": "Website. Daily posts. 2 reels a month. Site updates when needed.",
+        "description": "Website. Daily posts. 4 reels a week. Site updates when needed.",
         "price": "80",
         "priceCurrency": "USD",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "80",
-          "priceCurrency": "USD",
-          "unitText": "month"
-        }
-      },
-      {
-        "@type": "Offer",
-        "name": "Small Business Media: Full",
-        "description": "Website. Daily posts. A reel every week. Short monthly report on how posts did.",
-        "price": "120",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "120",
           "priceCurrency": "USD",
           "unitText": "month"
         }
@@ -321,6 +308,7 @@
     border-top: 1px solid var(--line-strong);
     border-left: 1px solid var(--line-strong);
   }
+  @media (min-width: 601px) { .features.features-three { grid-template-columns: repeat(3, 1fr); } }
   .features .card {
     background: transparent;
     box-shadow: none;
@@ -784,22 +772,18 @@
 <section>
   <h2 class="reveal">What You Get</h2>
   <p class="lead reveal">Everything is made from photos and video you send. No fancy shoot required.</p>
-  <div class="grid features reveal">
+  <div class="grid features features-three reveal">
     <div class="card">
       <h3>Simple Website</h3>
-      <p>A clean one-page site for your business, with updates when you need them on the Growth and Full plans.</p>
+      <p>A clean one-page site for your business, with updates when you need them on the Growth plan.</p>
     </div>
     <div class="card">
       <h3>Facebook Posts</h3>
-      <p>Regular posts that keep your name in front of local customers — three a week on Starter, or daily on Growth and Full.</p>
+      <p>Regular posts that keep your name in front of local customers — three a week on Starter, or daily on Growth.</p>
     </div>
     <div class="card">
       <h3>Reels</h3>
-      <p>Short videos from the photos and clips you send. Two a month on Growth, or one every week on Full.</p>
-    </div>
-    <div class="card">
-      <h3>A Monthly Report</h3>
-      <p>On the Full plan, a short monthly note on how your posts did, so you can see what's working.</p>
+      <p>Short videos from the photos and clips you send: two a week on Starter, or four a week on Growth.</p>
     </div>
   </div>
 </section>
@@ -869,6 +853,7 @@
         <ul>
           <li>Simple one-page website</li>
           <li>3 Facebook posts a week</li>
+          <li>2 reels a week</li>
           <li>First month free</li>
         </ul>
       </div>
@@ -878,19 +863,8 @@
         <ul>
           <li>Website</li>
           <li>Daily posts</li>
-          <li>2 reels a month</li>
+          <li>4 reels a week</li>
           <li>Site updates when needed</li>
-          <li>First month free</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Full</h3>
-        <p class="price">$120 <span class="price-period">/ month</span></p>
-        <ul>
-          <li>Website</li>
-          <li>Daily posts</li>
-          <li>A reel every week</li>
-          <li>Short monthly report on how posts did</li>
           <li>First month free</li>
         </ul>
       </div>
@@ -1015,7 +989,7 @@
     </div>
     <div class="card">
       <h3>Which platforms?</h3>
-      <p>A one-page website plus Facebook posts, and reels on the Growth and Full plans. If you also use Instagram or other accounts, we can talk about that.</p>
+      <p>A one-page website plus Facebook posts and reels: two reels a week on Starter, or four a week on Growth. If you also use Instagram or other accounts, we can talk about that.</p>
     </div>
     <div class="card">
       <h3>Can I review posts first?</h3>

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Order sermon videos and shorts | Sunday Sermon Media</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Newsreader';font-weight:500;font-display:swap;src:url('fonts/newsreader-500.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:400 700;font-display:swap;src:url('fonts/source-sans-3.woff2') format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{font-family:'Source Sans 3',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#f7f2e8;color:#1d2a38;font-size:16px;line-height:1.4}
+.page{max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#f7f2e8}
+.photo{width:100%;height:150px;object-fit:cover;object-position:50% 38%;display:block}
+.top{background:#13304d;color:#f7f2e8;padding:calc(18px + env(safe-area-inset-top)) 22px 14px}
+.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#d9b25c;font-weight:600}
+.brand a{color:inherit;text-decoration:none}
+.steps{display:flex;gap:6px;margin-top:12px}
+.steps i{flex:1;height:4px;background:#34506e;border-radius:2px}
+.steps i.on{background:#d9b25c}
+.stepno{margin-top:8px;font-size:13px;color:#b9c6d4}
+form{display:flex;flex-direction:column;flex:1}
+.step{padding:22px 22px 8px;flex:1}
+.step[hidden]{display:none}
+h1{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:30px;line-height:1.12;color:#13304d;margin-bottom:8px}
+h1:focus{outline:none}
+.sub{color:#4d5a68;font-size:16px;margin-bottom:18px}
+label.f,legend.f{display:block;font-weight:600;color:#13304d;margin:16px 0 6px;font-size:15px}
+.step>label.f:first-of-type{margin-top:4px}
+fieldset{border:0}
+input[type=text],input[type=url],input[type=email],input[type=date],textarea{width:100%;border:1.5px solid #c9bfae;background:#fffdf9;border-radius:6px;padding:13px 14px;font:inherit;font-size:16px;color:#1d2a38}
+input::placeholder,textarea::placeholder{color:#8a8377;opacity:1}
+input:focus,textarea:focus{outline:2px solid #13304d;outline-offset:1px;border-color:#13304d}
+textarea{resize:vertical;min-height:110px;line-height:1.4}
+.hint{font-size:14px;color:#5f6a75;margin-top:5px}
+.opt,.pick{display:flex;align-items:center;gap:14px;border:1.5px solid #d8cfbf;background:#fffdf9;border-radius:8px;padding:14px;margin-bottom:10px;cursor:pointer;position:relative}
+.pick{padding:9px}
+.opt input[type=checkbox],.opt input[type=radio],.pick input[type=radio],.other input[type=radio]{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.opt.sel,.pick.sel,.other.sel{border-color:#13304d;background:#e9eef4;box-shadow:inset 4px 0 0 #13304d}
+.opt:focus-within,.pick:focus-within,.other:focus-within{outline:2px solid #d9b25c;outline-offset:2px}
+.box{width:24px;height:24px;border:2px solid #8d99a6;border-radius:5px;flex:none;background:#fff;position:relative}
+input:checked+.box{background:#13304d;border-color:#13304d}
+input:checked+.box:after{content:"";position:absolute;left:7px;top:3px;width:6px;height:12px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.box.radio{border-radius:50%}
+input:checked+.box.radio:after{left:6px;top:6px;width:8px;height:8px;border:0;border-radius:50%;background:#fff;transform:none}
+.t{display:block;font-weight:600;color:#13304d;font-size:17px}
+.d{display:block;color:#56616d;font-size:14px;margin-top:2px;line-height:1.3}
+.grow{flex:1;min-width:0}
+.shorts{flex-wrap:nowrap}
+.num{display:flex;align-items:center;border:1.5px solid #13304d;border-radius:6px;overflow:hidden;background:#fff;flex:none}
+.num button{width:40px;height:40px;border:0;background:#fff;font:inherit;font-size:22px;color:#13304d;cursor:pointer}
+.num button:disabled{color:#a9b1ba;cursor:default}
+.num input{width:38px;height:40px;border:0;text-align:center;font:inherit;font-size:18px;font-weight:600;color:#13304d;background:#fff;padding:0;-moz-appearance:textfield}
+.num input::-webkit-outer-spin-button,.num input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.num.off{opacity:.45}
+.pick img.th{width:44%;max-width:176px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block;flex:none}
+.pick img.cp{width:150px;height:144px;object-fit:cover;border-radius:4px;display:block;flex:none}
+.other{border:1.5px solid #d8cfbf;background:#fffdf9;border-radius:8px;padding:0 9px 10px;margin-bottom:11px}
+.other .pick{border:0;background:transparent;box-shadow:none;margin:0;padding:12px 5px 10px}
+.other textarea{min-height:76px;font-size:15px}
+.note{background:#eef2f6;border-left:4px solid #d9b25c;padding:12px 14px;color:#2a3a4a;font-size:15px;margin-top:16px}
+.err{color:#9c2f1e;font-size:15px;font-weight:600;margin-top:10px}
+.err:empty{display:none}
+.bad{border-color:#9c2f1e!important}
+.row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #e0d7c8;font-size:16px}
+.row .k{color:#5a6570;flex:none}
+.row .v{color:#13304d;font-weight:600;text-align:right;overflow-wrap:anywhere}
+.row .v.none{color:#8a8377;font-weight:400}
+.pics{display:flex;gap:10px;margin-top:14px}
+.pics img{border-radius:4px;display:block;object-fit:cover}
+.pics img.a{width:150px;height:84px}
+.pics img.b{width:87px;height:84px}
+.step[data-step="6"] .row{padding:9px 0}
+.step[data-step="6"] .note{margin-top:12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.foot{position:sticky;bottom:0;margin-top:auto;padding:14px 22px calc(18px + env(safe-area-inset-bottom));display:flex;gap:12px;background:#f7f2e8;border-top:1px solid #e3dacb}
+.btn{flex:1;text-align:center;padding:15px;border-radius:6px;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.next{background:#b5432f;color:#fff;border:1.5px solid #b5432f}
+.next:hover{background:#9f3927}
+.back{flex:0 0 96px;border:1.5px solid #13304d;color:#13304d;background:transparent}
+.back[hidden]{display:none}
+@media (min-width:760px){
+  body{background:#ece5d7}
+  .page{margin:36px auto;min-height:0;border:1px solid #ddd3c2;border-radius:10px;overflow:hidden}
+  .photo{height:210px}
+  .foot{position:static}
+  .step{padding:28px 30px 12px}
+  .top{padding-left:30px;padding-right:30px}
+  .foot{padding-left:30px;padding-right:30px}
+}
+@media (min-width:760px) and (max-height:900px){
+  .page{margin:14px auto}
+  .photo{height:150px}
+}
+@media (max-width:350px){
+  .pick img.cp{width:118px;height:114px}
+  h1{font-size:27px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <img class="photo" id="hero" src="img/start-photo.jpg" width="1200" height="675" alt="A pastor preaching in a small church sanctuary">
+  <div class="top">
+    <div class="brand"><a href="/">Sunday Sermon Media</a></div>
+    <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="stepno" id="stepno">Step 1 of 6</div>
+  </div>
+
+  <form id="order" action="https://formsubmit.co/gospelsharepackage@gmail.com" method="POST" novalidate>
+    <input type="hidden" name="_subject" id="subject" value="New SSM order">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_next" value="https://sundaysermonmedia.com/order/thanks.html">
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+    <!-- Step 1 -->
+    <section class="step" data-step="1">
+      <h1 tabindex="-1">Let's get your Sunday sermon ready</h1>
+      <p class="sub">Tell us about this week's sermon and we'll take it from there.</p>
+      <label class="f" for="church">Church name</label>
+      <input type="text" id="church" name="Church name" autocomplete="organization" placeholder="Your church's name" required>
+      <label class="f" for="link">Link to the sermon</label>
+      <input type="url" id="link" name="Sermon link" inputmode="url" placeholder="Facebook, YouTube or Google Drive link" required>
+      <p class="hint">If the video is somewhere else, send any link we can open.</p>
+      <label class="f" for="email">Your email</label>
+      <input type="email" id="email" name="email" autocomplete="email" placeholder="you@yourchurch.org" required>
+      <p class="err" id="err1" role="alert"></p>
+    </section>
+
+    <!-- Step 2 -->
+    <section class="step" data-step="2" hidden>
+      <h1 tabindex="-1">What would you like made?</h1>
+      <p class="sub">Pick any that you want for this Sunday.</p>
+      <label class="opt"><input type="checkbox" name="Full sermon video" value="Yes" checked><span class="box"></span><span><span class="t">Full sermon video</span><span class="d">Cleaned audio, trimmed start and end</span></span></label>
+      <div class="opt shorts"><label style="display:flex;align-items:center;gap:14px;flex:1;cursor:pointer"><input type="checkbox" id="shorts" name="Short clips" value="Yes" checked><span class="box"></span><span class="grow"><span class="t">Short clips</span><span class="d">Vertical clips for Facebook, YouTube and TikTok</span></span></label>
+        <div class="num" id="num"><button type="button" id="minus" aria-label="Fewer short clips">&minus;</button><input type="number" id="count" name="Number of short clips" value="4" min="1" max="10" inputmode="numeric" aria-label="Number of short clips"><button type="button" id="plus" aria-label="More short clips">+</button></div></div>
+      <label class="opt"><input type="checkbox" name="Gotcha opener" value="Yes" checked><span class="box"></span><span><span class="t">Gotcha opener</span><span class="d">A 15&ndash;30 second short that opens on the strongest moment</span></span></label>
+      <label class="opt"><input type="checkbox" name="Extra question short" value="Yes"><span class="box"></span><span><span class="t">Extra question short</span><span class="d">One more short built around a question from the sermon</span></span></label>
+      <p class="err" id="err2" role="alert"></p>
+    </section>
+
+    <!-- Step 3 -->
+    <section class="step" data-step="3" hidden>
+      <h1 tabindex="-1">Pick a thumbnail look</h1>
+      <p class="sub">Examples from a real sermon. Yours will use your pastor and your sermon's words.</p>
+      <label class="pick"><img class="th" src="img/thumb-gold.jpg" width="800" height="450" alt="Thumbnail example with one key word in gold"><span class="grow"><span class="t">Gold highlight</span><span class="d">One key word in gold</span></span><input type="radio" name="Thumbnail look" value="Gold highlight" checked><span class="box radio"></span></label>
+      <label class="pick"><img class="th" src="img/thumb-cream.jpg" width="800" height="450" alt="Thumbnail example with every word in cream"><span class="grow"><span class="t">All cream</span><span class="d">Every word in cream</span></span><input type="radio" name="Thumbnail look" value="All cream"><span class="box radio"></span></label>
+      <div class="other" id="thumbOther">
+        <label class="pick"><input type="radio" name="Thumbnail look" value="Something else" id="thumbElse"><span class="box radio"></span><span class="grow"><span class="t">Something else</span><span class="d">Tell us what you have in mind</span></span></label>
+        <label class="hp" for="thumbDesc">Describe the thumbnail look you have in mind</label>
+        <textarea id="thumbDesc" name="Thumbnail description" placeholder="Describe the look you have in mind, such as colors, wording or a photo you'd like us to use."></textarea>
+      </div>
+      <div class="note">Want the words changed? Tell us on the notes page.</div>
+      <p class="err" id="err3" role="alert"></p>
+    </section>
+
+    <!-- Step 4 -->
+    <section class="step" data-step="4" hidden>
+      <h1 tabindex="-1">Pick a caption style</h1>
+      <p class="sub">Stills from shorts we have made.</p>
+      <label class="pick"><img class="cp" src="img/caption-bold-white.jpg" width="600" height="578" alt="Caption example with bold white words"><span class="grow"><span class="t">Bold white</span><span class="d">Large white words with a soft shadow</span></span><input type="radio" name="Caption style" value="Bold white" checked><span class="box radio"></span></label>
+      <label class="pick"><img class="cp" src="img/caption-white-gold.jpg" width="600" height="578" alt="Caption example with key words in gold"><span class="grow"><span class="t">White with gold</span><span class="d">Key words shown in gold</span></span><input type="radio" name="Caption style" value="White with gold"><span class="box radio"></span></label>
+      <div class="other" id="capOther">
+        <label class="pick"><input type="radio" name="Caption style" value="Something else" id="capElse"><span class="box radio"></span><span class="grow"><span class="t">Something else</span><span class="d">Tell us what you're thinking</span></span></label>
+        <label class="hp" for="capDesc">Describe the caption style you'd like</label>
+        <textarea id="capDesc" name="Caption description" placeholder="Describe the caption style you'd like, such as color, size or placement."></textarea>
+      </div>
+      <p class="err" id="err4" role="alert"></p>
+    </section>
+
+    <!-- Step 5 -->
+    <section class="step" data-step="5" hidden>
+      <h1 tabindex="-1">Anything else we should know?</h1>
+      <label class="f" for="notes">Notes for this week</label>
+      <textarea id="notes" name="Notes" placeholder="Anything we should know, such as parts to keep or the words you'd like on the thumbnail."></textarea>
+      <fieldset>
+        <legend class="f">Where should we send the files?</legend>
+        <label class="opt"><input type="radio" name="Delivery" value="Shared Google Drive folder" checked><span class="box radio"></span><span><span class="t">A shared Google Drive folder</span><span class="d">You can download every file and keep it</span></span></label>
+        <label class="opt"><input type="radio" name="Delivery" value="Drive link by email"><span class="box radio"></span><span><span class="t">Email me the Drive link</span><span class="d">Same folder, sent to your email</span></span></label>
+      </fieldset>
+      <label class="f" for="need">When do you need them?</label>
+      <input type="date" id="need" name="Needed by">
+    </section>
+
+    <!-- Step 6 -->
+    <section class="step" data-step="6" hidden>
+      <h1 tabindex="-1">Check your request</h1>
+      <div id="review"></div>
+      <div class="pics" id="pics"></div>
+      <div class="note">We'll email you when your Drive folder is ready.</div>
+    </section>
+
+    <div class="foot">
+      <button type="button" class="btn back" id="back" hidden>Back</button>
+      <button type="button" class="btn next" id="next">Next</button>
+    </div>
+  </form>
+</div>
+
+<script>
+(function(){
+  var form = document.getElementById('order');
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.step'));
+  var bars = document.querySelectorAll('.steps i');
+  var cur = 1, N = steps.length;
+  var $ = function(id){ return document.getElementById(id); };
+
+  function show(n, focus){
+    cur = Math.min(Math.max(n, 1), N);
+    steps.forEach(function(s){ s.hidden = (+s.dataset.step !== cur); });
+    bars.forEach(function(b, i){ b.classList.toggle('on', i < cur); });
+    $('stepno').textContent = 'Step ' + cur + ' of ' + N;
+    $('hero').hidden = cur !== 1;
+    $('back').hidden = cur === 1;
+    $('next').textContent = cur === N ? 'Send my request' : 'Next';
+    $('next').type = cur === N ? 'submit' : 'button';
+    if (cur === N) buildReview();
+    if (history.replaceState) history.replaceState(null, '', '#step' + cur);
+    window.scrollTo(0, 0);
+    if (focus) { var h = steps[cur-1].querySelector('h1'); if (h) h.focus({preventScroll:true}); }
+  }
+
+  function mark(el, bad){ el.classList.toggle('bad', !!bad); }
+
+  function valid(n){
+    if (n === 1) {
+      var c = $('church'), l = $('link'), e = $('email'), msg = [];
+      mark(c, !c.value.trim()); mark(l, !l.value.trim()); mark(e, false);
+      if (!c.value.trim()) msg.push('Please add your church name.');
+      if (!l.value.trim()) msg.push('Please add a link to the sermon.');
+      var em = e.value.trim();
+      if (!em || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { mark(e, true); msg.push('Please add an email we can reply to.'); }
+      $('err1').textContent = msg.join(' ');
+      return !msg.length;
+    }
+    if (n === 2) {
+      var any = form.querySelectorAll('.step[data-step="2"] input[type=checkbox]:checked').length;
+      $('err2').textContent = any ? '' : 'Please pick at least one thing for us to make.';
+      return !!any;
+    }
+    if (n === 3 && $('thumbElse').checked && !$('thumbDesc').value.trim()) {
+      $('err3').textContent = 'Please describe the thumbnail look you have in mind.'; mark($('thumbDesc'), true); return false;
+    }
+    if (n === 3) { $('err3').textContent = ''; mark($('thumbDesc'), false); }
+    if (n === 4 && $('capElse').checked && !$('capDesc').value.trim()) {
+      $('err4').textContent = 'Please describe the caption style you would like.'; mark($('capDesc'), true); return false;
+    }
+    if (n === 4) { $('err4').textContent = ''; mark($('capDesc'), false); }
+    return true;
+  }
+
+  $('next').addEventListener('click', function(ev){
+    if (cur < N) { if (valid(cur)) show(cur + 1, true); }
+  });
+  $('back').addEventListener('click', function(){ show(cur - 1, true); });
+
+  form.addEventListener('submit', function(ev){
+    for (var i = 1; i < N; i++) { if (!valid(i)) { ev.preventDefault(); show(i, true); return; } }
+    if (form.dataset.sent) { ev.preventDefault(); return; }
+    form.dataset.sent = '1';
+    var church = $('church').value.trim();
+    $('subject').value = 'New SSM order - ' + church;
+    // Unchecked boxes still report "No" in the email.
+    form.querySelectorAll('.step[data-step="2"] input[type=checkbox]').forEach(function(cb){
+      if (!cb.checked) { var h = document.createElement('input'); h.type = 'hidden'; h.name = cb.name; h.value = 'No'; form.appendChild(h); }
+    });
+    if (!$('shorts').checked) $('count').disabled = true;
+    var d = $('need');
+    if (d.value) { d.dataset.iso = d.value; d.type = 'text'; d.value = niceDate(d.dataset.iso); }
+    if (!$('thumbElse').checked) $('thumbDesc').disabled = true;
+    if (!$('capElse').checked) $('capDesc').disabled = true;
+    $('next').textContent = 'Sending...';
+  });
+
+  // Selected look
+  function refreshSel(){
+    form.querySelectorAll('.opt, .pick').forEach(function(l){
+      var inp = l.querySelector('input[type=checkbox], input[type=radio]');
+      if (inp) l.classList.toggle('sel', inp.checked);
+    });
+    form.querySelectorAll('.other').forEach(function(o){
+      var r = o.querySelector('input[type=radio]');
+      o.classList.toggle('sel', r.checked);
+    });
+    var on = $('shorts').checked;
+    $('num').classList.toggle('off', !on);
+    $('count').disabled = !on; $('minus').disabled = !on; $('plus').disabled = !on;
+  }
+  form.addEventListener('change', refreshSel);
+  form.addEventListener('input', function(ev){
+    if (ev.target.id === 'thumbDesc' && ev.target.value.trim()) { $('thumbElse').checked = true; refreshSel(); }
+    if (ev.target.id === 'capDesc' && ev.target.value.trim()) { $('capElse').checked = true; refreshSel(); }
+  });
+
+  function clampCount(){ var v = parseInt($('count').value, 10); if (isNaN(v)) v = 1; $('count').value = Math.min(10, Math.max(1, v)); }
+  $('minus').addEventListener('click', function(){ clampCount(); $('count').value = Math.max(1, +$('count').value - 1); });
+  $('plus').addEventListener('click', function(){ clampCount(); $('count').value = Math.min(10, +$('count').value + 1); });
+  $('count').addEventListener('change', clampCount);
+
+  function niceDate(iso){
+    var p = iso.split('-'); if (p.length !== 3) return iso;
+    var dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    return dt.toLocaleDateString('en-US', {weekday:'long', month:'short', day:'numeric'});
+  }
+
+  function val(name){ var el = form.querySelector('[name="' + name + '"]:checked') || form.querySelector('[name="' + name + '"]'); return el ? el.value.trim() : ''; }
+  function checked(name){ var el = form.querySelector('input[name="' + name + '"]'); return el && el.checked; }
+
+  function buildReview(){
+    var thumb = val('Thumbnail look'), cap = val('Caption style');
+    if (thumb === 'Something else' && $('thumbDesc').value.trim()) thumb = 'Something else: ' + $('thumbDesc').value.trim();
+    if (cap === 'Something else' && $('capDesc').value.trim()) cap = 'Something else: ' + $('capDesc').value.trim();
+    var shorts = checked('Short clips') ? $('count').value : 'No';
+    var rows = [
+      ['Church', $('church').value.trim()],
+      ['Sermon', $('link').value.trim()],
+      ['Email', $('email').value.trim()],
+      ['Full sermon', checked('Full sermon video') ? 'Yes' : 'No'],
+      ['Short clips', shorts],
+      ['Gotcha opener', checked('Gotcha opener') ? 'Yes' : 'No'],
+      ['Extra question short', checked('Extra question short') ? 'Yes' : 'No'],
+      ['Thumbnail', thumb],
+      ['Captions', cap],
+      ['Notes', $('notes').value.trim()],
+      ['Delivery', val('Delivery') === 'Drive link by email' ? 'Drive link by email' : 'Google Drive folder'],
+      ['Needed by', $('need').value ? niceDate($('need').value) : '']
+    ];
+    var box = $('review'); box.innerHTML = '';
+    rows.forEach(function(r){
+      if ((r[0] === 'Notes' || r[0] === 'Needed by') && !r[1]) return;
+      var d = document.createElement('div'); d.className = 'row';
+      var k = document.createElement('span'); k.className = 'k'; k.textContent = r[0];
+      var v = document.createElement('span'); v.className = 'v' + (r[1] ? '' : ' none'); v.textContent = r[1] || 'Not filled in';
+      d.appendChild(k); d.appendChild(v); box.appendChild(d);
+    });
+    var pics = $('pics'); pics.innerHTML = '';
+    var t = val('Thumbnail look'), c = val('Caption style');
+    if (t === 'Gold highlight' || t === 'All cream') { var a = new Image(); a.className = 'a'; a.src = t === 'Gold highlight' ? 'img/thumb-gold.jpg' : 'img/thumb-cream.jpg'; a.alt = 'Chosen thumbnail look'; pics.appendChild(a); }
+    if (c === 'Bold white' || c === 'White with gold') { var b = new Image(); b.className = 'b'; b.src = c === 'Bold white' ? 'img/caption-bold-white.jpg' : 'img/caption-white-gold.jpg'; b.alt = 'Chosen caption style'; pics.appendChild(b); }
+  }
+
+  // Keep Enter from skipping ahead except in the normal way
+  form.addEventListener('keydown', function(ev){
+    if (ev.key === 'Enter' && ev.target.tagName !== 'TEXTAREA' && cur < N) { ev.preventDefault(); if (valid(cur)) show(cur + 1, true); }
+  });
+
+  refreshSel();
+  var m = /^#step([1-6])$/.exec(location.hash);
+  show(m ? +m[1] : 1, false);
+})();
+</script>
+</body>
+</html>

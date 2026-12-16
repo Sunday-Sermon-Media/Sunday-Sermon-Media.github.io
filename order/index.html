@@ -111,12 +111,11 @@ input:checked+.box.radio:after{left:6px;top:6px;width:8px;height:8px;border:0;bo
     <div class="stepno" id="stepno">Step 1 of 6</div>
   </div>
 
-  <form id="order" action="https://formsubmit.co/gospelsharepackage@gmail.com" method="POST" novalidate>
-    <input type="hidden" name="_subject" id="subject" value="New SSM order">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="true">
-    <input type="hidden" name="_next" value="https://sundaysermonmedia.com/order/thanks.html">
-    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+  <form id="order" action="https://api.web3forms.com/submit" method="POST" novalidate>
+    <input type="hidden" name="access_key" value="87da418e-4325-41c5-8a9d-5bf08d0009eb">
+    <input type="hidden" name="subject" id="subject" value="New SSM order">
+    <input type="hidden" name="redirect" value="https://sundaysermonmedia.com/order/thanks.html">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 
     <!-- Step 1 -->
     <section class="step" data-step="1">

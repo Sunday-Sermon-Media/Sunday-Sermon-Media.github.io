@@ -255,7 +255,8 @@ input:checked+.box.radio:after{left:6px;top:6px;width:8px;height:8px;border:0;bo
   }
 
   $('next').addEventListener('click', function(ev){
-    if (cur < N) { if (valid(cur)) show(cur + 1, true); }
+    // Stop this click from submitting if the button turns into the Send button during the click.
+    if (cur < N) { ev.preventDefault(); if (valid(cur)) show(cur + 1, true); }
   });
   $('back').addEventListener('click', function(){ show(cur - 1, true); });
 

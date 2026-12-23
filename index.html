@@ -678,6 +678,32 @@
       transition: none !important;
     }
   }
+
+  /* Free Guide for Pastors (church view only) */
+  .guide-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3.5rem; align-items: start; }
+  .guide-copy .lead { margin-bottom: 1.1rem; }
+  .guide-list { list-style: none; margin: 0.4rem 0 0; }
+  .guide-list li { position: relative; padding-left: 1.1rem; margin-bottom: 0.4rem; }
+  .guide-list li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 0.38rem; height: 0.38rem; background: var(--clay); }
+  .guide-form-wrap { background: var(--surface); border: 1px solid var(--line-strong); box-shadow: inset 0 3px 0 var(--gold-deep); padding: 1.7rem 1.6rem 1.6rem; }
+  .guide-form label { display: block; font-weight: 600; color: var(--ink); font-size: 0.98rem; margin: 0 0 0.3rem; }
+  .guide-form label .opt { font-weight: 400; color: var(--muted); }
+  .guide-form input[type=text], .guide-form input[type=email] {
+    display: block; width: 100%; font: inherit; font-size: 1.02rem; color: var(--ink);
+    background: var(--paper); border: 1px solid var(--line-strong); border-radius: 2px;
+    padding: 0.7rem 0.8rem; margin: 0 0 1rem;
+  }
+  .guide-form input:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+  .guide-form .btn { border: 0; cursor: pointer; font-size: 1.02rem; margin-top: 0.2rem; width: 100%; }
+  .guide-form .btn[disabled] { opacity: 0.7; cursor: default; }
+  .guide-note { font-size: 0.9rem; color: var(--muted); margin: 0.8rem 0 0; }
+  .guide-err { color: var(--clay); font-size: 0.95rem; margin: 0.7rem 0 0; }
+  .guide-err:empty { display: none; }
+  .guide-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .guide-done h3 { font-size: 1.4rem; font-weight: 500; margin-bottom: 0.4rem; }
+  .guide-done p { margin: 0 0 0.6rem; }
+  .guide-done .btn { margin-top: 0.6rem; }
+  @media (max-width: 860px) { .guide-grid { grid-template-columns: 1fr; gap: 1.8rem; } }
 </style>
 </head>
 <body data-mode="church">
@@ -769,6 +795,44 @@
     </div>
   </div>
 </section>
+
+<div class="full-width band-soft church-only" id="free-guide-band">
+<section class="guide-section" id="free-guide">
+  <div class="guide-grid">
+    <div class="guide-copy reveal">
+      <p class="work-label">Free guide for pastors</p>
+      <h2>The Small Church Sermon Reach Guide</h2>
+      <p class="lead">A free 7-page guide on turning one Sunday message into a week of outreach. It shows how to spot the clip-worthy moments in your sermon, simple audio and framing tips for phones, and a weekly posting rhythm that won't burn you out.</p>
+      <ul class="guide-list">
+        <li>Why visitors rarely watch a full 50-minute livestream</li>
+        <li>Three ways to find 45 to 60 second moments in any sermon</li>
+        <li>A simple weekly plan for Facebook, YouTube Shorts and TikTok</li>
+      </ul>
+    </div>
+    <div class="guide-form-wrap reveal">
+      <form class="guide-form" id="guide-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="87da418e-4325-41c5-8a9d-5bf08d0009eb">
+        <input type="hidden" name="subject" value="SSM Lead Magnet Download: Small Church Sermon Reach Guide">
+        <input type="hidden" name="from_name" value="Sunday Sermon Media website">
+        <input type="checkbox" name="botcheck" class="guide-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label for="guide-name">Your name <span class="opt">(optional)</span></label>
+        <input type="text" id="guide-name" name="Pastor name" autocomplete="given-name" placeholder="First name">
+        <label for="guide-email">Email</label>
+        <input type="email" id="guide-email" name="email" autocomplete="email" placeholder="you@yourchurch.org" required>
+        <button class="btn" type="submit" id="guide-submit">Get the Free Guide</button>
+        <p class="guide-err" id="guide-err" role="alert"></p>
+        <p class="guide-note">We'll only use your email to follow up if you'd like help with your church's videos.</p>
+      </form>
+      <div class="guide-done" id="guide-done" hidden>
+        <h3 tabindex="-1">Your guide is ready</h3>
+        <p>Thank you. Tap the button below to open or download the PDF.</p>
+        <a class="btn" id="guide-download" href="/downloads/small-church-sermon-reach-guide.pdf" target="_blank" rel="noopener" download>Download the Free Guide (PDF)</a>
+      </div>
+      <noscript><p class="guide-note"><a href="/downloads/small-church-sermon-reach-guide.pdf">Download the free guide (PDF)</a></p></noscript>
+    </div>
+  </div>
+</section>
+</div>
 
 <section class="biz-only">
   <h2 class="reveal">How It Works</h2>
@@ -1196,5 +1260,65 @@
   });
 })();
 </script>
+<script>
+(function () {
+  var form = document.getElementById("guide-form");
+  if (!form) return;
+  var email = document.getElementById("guide-email");
+  var err = document.getElementById("guide-err");
+  var btn = document.getElementById("guide-submit");
+  var done = document.getElementById("guide-done");
+  var PDF = "/downloads/small-church-sermon-reach-guide.pdf";
+
+  function showDone() {
+    form.hidden = true;
+    done.hidden = false;
+    var h = done.querySelector("h3");
+    if (h) h.focus({ preventScroll: true });
+    var a = document.createElement("a");
+    a.href = PDF; a.target = "_blank"; a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    err.textContent = "";
+    var v = email.value.trim();
+    if (!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      err.textContent = "Please enter a valid email address.";
+      email.focus();
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = "Sending...";
+    var data = new FormData(form);
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Accept": "application/json" },
+      body: data,
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (j) {
+        if (!res.ok || j.success === false) throw new Error(j.message || "Submission failed");
+        showDone();
+      });
+    }).catch(function () {
+      err.textContent = "";
+      err.appendChild(document.createTextNode("Something went wrong sending the form, but you can still "));
+      var a = document.createElement("a");
+      a.href = PDF; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = "download the guide here";
+      err.appendChild(a);
+      err.appendChild(document.createTextNode("."));
+      btn.disabled = false;
+      btn.textContent = "Get the Free Guide";
+    }).then(function () { if (timer) clearTimeout(timer); });
+  });
+})();
+<\/script>
 </body>
 </html>

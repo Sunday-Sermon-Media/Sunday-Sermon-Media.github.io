@@ -1,0 +1,274 @@
+/* Sunday Sermon Media website chat — Option 1 instant FAQ */
+#ssm-chat-root {
+  --ssm-navy: #161d29;
+  --ssm-navy-2: #13304d;
+  --ssm-cream: #f7f3eb;
+  --ssm-surface: #fffcf7;
+  --ssm-gold: #d4b56a;
+  --ssm-gold-btn: #c9a24c;
+  --ssm-ink: #1c1914;
+  --ssm-soft: #3a342c;
+  --ssm-muted: #6b6458;
+  --ssm-line: rgba(22, 29, 41, 0.14);
+  font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  color: var(--ssm-soft);
+  line-height: 1.45;
+  position: relative;
+  z-index: 2147483000;
+}
+#ssm-chat-root *,
+#ssm-chat-root *::before,
+#ssm-chat-root *::after { box-sizing: border-box; }
+
+#ssm-chat-launcher {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 2147483000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100vw - 28px);
+  border: 1px solid rgba(212, 181, 106, 0.55);
+  background: #13304d;
+  color: #fffcf7;
+  border-radius: 999px;
+  padding: 12px 16px 12px 14px;
+  font: 650 15px/1.2 "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  box-shadow: 0 10px 28px rgba(22, 29, 41, 0.28);
+  cursor: pointer;
+}
+#ssm-chat-launcher:focus-visible,
+#ssm-chat-root button:focus-visible,
+#ssm-chat-root input:focus-visible,
+#ssm-chat-root textarea:focus-visible {
+  outline: 2px solid #d4b56a;
+  outline-offset: 2px;
+}
+#ssm-chat-launcher svg { width: 20px; height: 20px; flex: none; }
+#ssm-chat-launcher[aria-expanded="true"] { display: none; }
+
+#ssm-chat-panel {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 2147483001;
+  width: min(390px, calc(100vw - 32px));
+  height: min(760px, calc(100dvh - 24px));
+  display: flex;
+  flex-direction: column;
+  background: #f7f3eb;
+  color: #1c1914;
+  border: 1px solid rgba(212, 181, 106, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 18px 48px rgba(22, 29, 41, 0.32);
+  overflow: hidden;
+}
+#ssm-chat-panel[hidden] { display: none; }
+
+.ssm-chat-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  background: #161d29;
+  color: #fffcf7;
+  padding: 14px 14px 13px 16px;
+  border-bottom: 3px solid #d4b56a;
+  flex: none;
+}
+.ssm-chat-kicker {
+  margin: 0;
+  color: #d4b56a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ssm-chat-title {
+  margin: 2px 0 0;
+  font-family: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 22px;
+  line-height: 1.15;
+  font-weight: 500;
+  color: #fffcf7;
+}
+.ssm-chat-close {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(212, 181, 106, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: #fffcf7;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ssm-chat-thread {
+  flex: 1 1 0;
+  min-height: 120px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px 14px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ssm-chat-bubble {
+  max-width: 92%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.ssm-chat-bubble p { margin: 0; }
+.ssm-chat-bubble p + p { margin-top: 6px; }
+.ssm-chat-from-will {
+  align-self: flex-start;
+  background: #fffcf7;
+  border: 1px solid var(--ssm-line);
+  border-bottom-left-radius: 4px;
+  color: #1c1914;
+}
+.ssm-chat-from-visitor {
+  align-self: flex-end;
+  background: #13304d;
+  color: #fffcf7;
+  border-bottom-right-radius: 4px;
+}
+.ssm-chat-who {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+  opacity: 0.78;
+}
+.ssm-chat-from-will .ssm-chat-who { color: #8a6a22; opacity: 1; }
+
+.ssm-chat-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 2px;
+}
+.ssm-chat-q,
+.ssm-chat-more {
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(19, 48, 77, 0.22);
+  background: #fffcf7;
+  color: #13304d;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: 650 14.5px/1.3 "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  cursor: pointer;
+}
+.ssm-chat-q:hover,
+.ssm-chat-more:hover { border-color: #c9a24c; background: #fff; }
+.ssm-chat-more {
+  background: #13304d;
+  color: #fffcf7;
+  border-color: #13304d;
+  text-align: center;
+}
+.ssm-chat-secondary[hidden] { display: none; }
+
+.ssm-chat-composer {
+  flex: 0 0 auto;
+  max-height: 68%;
+  overflow-y: auto;
+  border-top: 1px solid rgba(22, 29, 41, 0.12);
+  background: #fffcf7;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+}
+.ssm-chat-ask {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  background: #c9a24c;
+  color: #161d29;
+  font: 750 14.5px/1.25 "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  padding: 11px 12px;
+  cursor: pointer;
+}
+.ssm-chat-form { display: flex; flex-direction: column; gap: 5px; }
+.ssm-chat-form[hidden],
+.ssm-chat-ask[hidden] { display: none; }
+.ssm-chat-form label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #13304d;
+  margin: 0;
+}
+.ssm-chat-form input,
+.ssm-chat-form textarea {
+  width: 100%;
+  margin-top: 3px;
+  border: 1px solid rgba(22, 29, 41, 0.22);
+  border-radius: 8px;
+  background: #fff;
+  color: #1c1914;
+  font: 400 15px/1.35 "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  padding: 7px 9px;
+}
+.ssm-chat-form textarea { min-height: 52px; resize: vertical; }
+.ssm-chat-form-actions { display: flex; gap: 8px; }
+.ssm-chat-send,
+.ssm-chat-back {
+  border-radius: 8px;
+  padding: 9px 12px;
+  font: 700 14px/1.2 "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  cursor: pointer;
+}
+.ssm-chat-send {
+  flex: 1;
+  border: 0;
+  background: #13304d;
+  color: #fffcf7;
+}
+.ssm-chat-back {
+  border: 1px solid rgba(19, 48, 77, 0.28);
+  background: transparent;
+  color: #13304d;
+}
+.ssm-chat-err { margin: 0; color: #9b341f; font-size: 13px; min-height: 0; }
+.ssm-chat-hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+}
+.ssm-chat-note {
+  margin: 0;
+  color: #6b6458;
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  #ssm-chat-launcher {
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(10px, env(safe-area-inset-bottom));
+    padding: 10px 12px;
+    font-size: 13.5px;
+    gap: 6px;
+  }
+  #ssm-chat-launcher svg { width: 18px; height: 18px; }
+  #ssm-chat-panel {
+    right: 8px;
+    left: 8px;
+    bottom: 8px;
+    width: auto;
+    height: min(92dvh, calc(100dvh - 16px));
+    border-radius: 14px;
+  }
+  .ssm-chat-title { font-size: 20px; }
+  .ssm-chat-bubble { font-size: 15px; }
+}
+

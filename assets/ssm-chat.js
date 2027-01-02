@@ -17,7 +17,7 @@
       id: "q2",
       button: "What's included?",
       question: "What does our church get?",
-      answer: "Each week you get your full sermon video with a custom thumbnail, plus 4–8 captioned vertical shorts with cleaned audio. Every short comes with a ready-to-copy post caption and Scripture reference. Both rates also include a simple church website, a sermon podcast on Spotify and Apple Podcasts at no extra cost, and Sunday Slides with Live Scripture Listener and optional live captions."
+      answer: "Each week you get your full sermon video with a custom thumbnail, plus 4–8 captioned vertical shorts with cleaned audio. Every short comes with a ready-to-copy post caption and Scripture reference. Both rates also include a simple church website and a sermon podcast on Spotify and Apple Podcasts at no extra cost. Sunday Slides is separate: it is $0 and free forever for small churches, even without a subscription. There are no watermarks or per-PC fees, and it runs in any browser with nothing to install. It includes Live Scripture Listener and optional live captions. Email gospelsharepackage@gmail.com with your church name and I’ll send you free access."
     },
     {
       id: "q3",

@@ -4,13 +4,13 @@
   <meta name="google-site-verification" content="Bz1UIaOq1yahoGRFtrjpZ62WRjNVAHy8ONvFtQ1dbcI">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sermon clips, weekly shorts, sermon audio cleanup, Sunday Slides, and custom church websites for small churches. $40/month small-church rate or $80/month standard rate. First month free.">
+  <meta name="description" content="Sunday Slides is free forever for small churches, with Live Scripture Listener and optional live captions. Hands-off weekly sermon clips and church websites: $40/month small-church rate or $80/month standard rate. First month free.">
   <title>Sermon Clips, Video Editing &amp; Websites for Small Churches | Sunday Sermon Media</title>
   <link rel="canonical" href="https://sundaysermonmedia.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sunday Sermon Media">
   <meta property="og:title" content="Sermon Clips, Video Editing &amp; Websites for Small Churches | Sunday Sermon Media">
-  <meta property="og:description" content="Sermon clips, weekly shorts, sermon audio cleanup, Sunday Slides, and custom church websites for small churches. $40/month small-church rate or $80/month standard rate. First month free.">
+  <meta property="og:description" content="Sunday Slides is free forever for small churches, with Live Scripture Listener and optional live captions. Hands-off weekly sermon clips and church websites: $40/month small-church rate or $80/month standard rate. First month free.">
   <meta property="og:url" content="https://sundaysermonmedia.com/">
   <meta property="og:image" content="https://sundaysermonmedia.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Sunday Sermon Media: sermon videos and weekly reels for small churches">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sermon Clips, Video Editing &amp; Websites for Small Churches | Sunday Sermon Media">
-  <meta name="twitter:description" content="Sermon clips, weekly shorts, sermon audio cleanup, Sunday Slides, and custom church websites for small churches. $40/month small-church rate or $80/month standard rate. First month free.">
+  <meta name="twitter:description" content="Sunday Slides is free forever for small churches, with Live Scripture Listener and optional live captions. Hands-off weekly sermon clips and church websites: $40/month small-church rate or $80/month standard rate. First month free.">
   <meta name="twitter:image" content="https://sundaysermonmedia.com/og-image.jpg">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -54,8 +54,16 @@
       "itemListElement": [
         {
           "@type": "Offer",
+          "name": "Sunday Slides — Free Forever for small churches",
+          "description": "Free forever for small churches, with no subscription required. Zero watermarks, no per-PC fees, runs in any browser with no install. Includes Live Scripture Listener and optional live captions.",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://sundaysermonmedia.com/#sunday-slides"
+        },
+        {
+          "@type": "Offer",
           "name": "Small-church rate",
-          "description": "Full package: cleaned sermon audio, full sermon video with custom thumbnail, 4–8 captioned shorts each week with ready-to-copy captions, a custom church website, monthly council summary, and Sunday Slides with Live Scripture Listener and optional live captions. $480 a year. First month free, no setup fee, no contract.",
+          "description": "Full package: cleaned sermon audio, full sermon video with custom thumbnail, 4–8 captioned shorts each week with ready-to-copy captions, a custom church website, and a monthly council summary. $480 a year. Sunday Slides with Live Scripture Listener and optional live captions is free forever for small churches. First month free, no setup fee, no contract.",
           "price": "40",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -68,7 +76,7 @@
         {
           "@type": "Offer",
           "name": "Standard rate",
-          "description": "Full package for larger congregations: custom church website, cleaned sermon audio, full sermon video, 4–8 captioned reels/shorts each week, monthly summary, and Sunday Slides with Live Scripture Listener and optional live captions.",
+          "description": "Full package for larger congregations: custom church website, cleaned sermon audio, full sermon video, 4–8 captioned reels/shorts each week, and a monthly summary. This package also includes Sunday Slides with Live Scripture Listener and optional live captions; Sunday Slides is free forever for small churches.",
           "price": "80",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -1321,6 +1329,53 @@
       .audio-frame.is-playing .wave-svg rect { animation: none !important; }
       .morph-btn, .morph-btn span { transition: none !important; }
     }
+
+    /* Sunday Slides — free forever for small churches */
+    .slides-hero-note {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 16px;
+      background: var(--card);
+      border: 2px dashed var(--gold);
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      color: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
+    }
+    .slides-hero-note:hover { color: var(--barn); }
+    .slides-hero-note span { text-decoration: underline; text-underline-offset: 3px; }
+    #sunday-slides {
+      margin: 26px 0 36px;
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 22px 12px 24px 14px / 14px 22px 12px 24px;
+      padding: 30px;
+      box-shadow: 5px 6px 0 rgba(197, 139, 42, 0.35);
+    }
+    #sunday-slides h2 { font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 12px; }
+    #sunday-slides { margin: 0; }
+    #sunday-slides p { color: var(--ink-soft); line-height: 1.6; }
+    .slides-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+    .slides-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; list-style: none; padding: 0; margin: 20px 0 24px; }
+    .slides-features li { padding-left: 26px; position: relative; font-weight: 600; }
+    .slides-features li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); }
+    .slides-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .slides-existing { font-size: 0.93rem; margin: 14px 0 0 !important; }
+    #sunday-slides a:not(.btn-solid):not(.btn-outline), .slides-hero-note:focus-visible { color: var(--barn); }
+    .slides-next { background: var(--paper-warm); border: 1.5px dashed var(--gold-dark); border-radius: 16px 10px 18px 12px; padding: 24px; transform: rotate(0.6deg); }
+    #sunday-slides .slides-next-title { font-family: var(--font-serif); font-size: 1.4rem; margin: 0 0 12px; }
+    @media (max-width: 860px) {
+      .slides-layout { grid-template-columns: 1fr; }
+      .slides-next { transform: none; }
+    }
+    @media (max-width: 480px) {
+      #sunday-slides { padding: 22px 18px; }
+      .slides-features { grid-template-columns: 1fr; }
+      .slides-actions > a { width: 100%; text-align: center; }
+    }
   </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -1393,6 +1448,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
             <a href="#value" class="btn-outline">See the Full Breakdown</a>
           </div>
 
+          <a class="slides-hero-note" href="#sunday-slides">Sunday Slides is $0—free forever for small churches. <span>See what’s included ↓</span></a>
           <div class="hero-margin-note">
             <svg class="draw" viewBox="0 0 64 32" fill="none" aria-hidden="true">
               <path pathLength="1" d="M4 26 C 18 28, 34 20, 48 8" stroke="#8C3B30" stroke-width="2.6" stroke-linecap="round"/>
@@ -1412,7 +1468,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
           <ul class="hero-card-list">
             <li><span class="hero-card-dot" aria-hidden="true"></span><div><strong>Cleaned full sermon video</strong> with leveled audio, title, Scripture, and custom thumbnail.</div></li>
             <li><span class="hero-card-dot" aria-hidden="true"></span><div><strong>4–8 captioned vertical shorts</strong> numbered by day (<code>01_Mon</code>, <code>02_Tue</code>…) with Scripture captions.</div></li>
-            <li><span class="hero-card-dot" aria-hidden="true"></span><div><strong>Custom church website + Sunday Slides</strong> with Live Scripture Listener, prayer form, and giving button.</div></li>
+            <li><span class="hero-card-dot" aria-hidden="true"></span><div><strong>Custom church website</strong> with prayer form and giving button, <strong>plus Sunday Slides</strong> with Live Scripture Listener—free forever for small churches.</div></li>
             <li><span class="hero-card-dot" aria-hidden="true"></span><div><strong>100% unbranded</strong>—only your church’s name, never our logo or watermark.</div></li>
           </ul>
           <div class="verse-box">
@@ -1421,6 +1477,39 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
           </div>
         </aside>
       </div>
+    </section>
+
+    <section class="paper-surface band" aria-label="Sunday Slides" style="padding-top:36px;padding-bottom:36px;">
+      <div class="wrap">
+        <!-- Sunday Slides free forever -->
+        <div id="sunday-slides" role="region" aria-labelledby="sunday-slides-title">
+          <div class="slides-layout">
+            <div>
+              <p class="eyebrow">A gift for small churches</p>
+              <h2 id="sunday-slides-title">Sunday Slides is $0—Free Forever for small churches</h2>
+              <p>Put your Scripture, song lyrics, and announcements on the church screen. Use Sunday Slides as long as you like, with no subscription required.</p>
+              <ul class="slides-features">
+                <li>Zero watermarks</li>
+                <li>No per-PC fees</li>
+                <li>Runs right in any browser—no install</li>
+                <li>Live Scripture Listener &amp; optional live captions</li>
+              </ul>
+              <div class="slides-actions">
+                <a class="btn-solid" href="mailto:gospelsharepackage@gmail.com?subject=Free%20Sunday%20Slides%20for%20our%20church">Email Will for Free Access →</a>
+                <a class="btn-outline" href="/free-slides/">Free PowerPoint Slides</a>
+              </div>
+              <p class="slides-existing">Email your church’s name and Will will send you a free Church Access Code. <a href="https://sunday-slides.apps.grok.bot/">Already have a code? Open Sunday Slides →</a></p>
+            </div>
+            <div class="slides-next">
+              <p class="hand-note">After Sunday service…</p>
+              <h3 class="slides-next-title">Let us handle your weekly sermon clips</h3>
+              <p>If you’d like us to turn Sunday’s sermon into a full week of captioned clips, hands-off, our done-for-you package is <strong>$40/month for small churches</strong> or <strong>$80/month</strong> at the standard rate.</p>
+              <p>First month free. No contract. Cancel anytime. After the free month, pay online by debit or credit card through a Square invoice or PayPal invoice.</p>
+              <a class="btn-outline" href="#free-sample">Get Free Sample Clips →</a>
+            </div>
+          </div>
+        </div>
+          </div>
     </section>
 
     <div class="torn-to-warm" aria-hidden="true"></div>
@@ -1441,8 +1530,8 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
               <p>Every church gets a clean, unique website with service times, a private prayer request form, online giving button, events calendar, and sermon archive. Already have a site? We move it over free.</p>
             </div>
             <div class="value-point">
-              <h3>Sunday Slides with Live Scripture Listener</h3>
-              <p>Included at no extra charge, with optional live captions so every verse lands clearly in the sanctuary and on the livestream.</p>
+              <h3><a href="#sunday-slides" style="color:inherit;">Sunday Slides with Live Scripture Listener</a></h3>
+              <p>$0—free forever for small churches, with no subscription needed. No watermarks, no install, and optional live captions so every verse lands clearly in the sanctuary and on the livestream.</p>
             </div>
             <div class="value-point">
               <h3>Podcast, devotionals &amp; monthly council summary</h3>
@@ -1472,7 +1561,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
               <div class="r-row"><span>4–8 weekly 9:16 captioned shorts</span><span>INCL.</span></div>
               <div class="r-row"><span>Scripture &amp; copy-paste captions</span><span>INCL.</span></div>
               <div class="r-row"><span>Custom unique church website</span><span>INCL.</span></div>
-              <div class="r-row"><span>Sunday Slides + Live Scripture</span><span>INCL.</span></div>
+              <div class="r-row"><span>Sunday Slides + Live Scripture</span><span>$0</span></div>
               <div class="r-row"><span>Sermon podcast (Spotify/Apple)</span><span>INCL.</span></div>
               <div class="r-row"><span>Weekly devotionals &amp; summaries</span><span>INCL.</span></div>
               <div class="r-row"><span>Monthly church council summary</span><span>INCL.</span></div>
@@ -1726,7 +1815,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
         <div class="pricing-grid">
           <article class="price-card featured" data-rough-border="#C58B2A">
             <span class="price-badge">Small-Church Rate</span>
-            <h3>Everything your church needs each week</h3>
+            <h3>Hands-off weekly sermon clips and more</h3>
             <div class="price-amount">
               <strong>$40</strong>
               <span>/ month ($480/year)</span>
@@ -1738,7 +1827,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
               <li>4–8 captioned vertical shorts/week for Facebook, Instagram, YouTube Shorts &amp; TikTok</li>
               <li>Ready-to-copy post captions with Scripture references for every short</li>
               <li>Custom, unique church website (prayer form, online giving, events, sermon archive)</li>
-              <li>Sunday Slides with Live Scripture Listener &amp; optional live captions</li>
+              <li><a href="#sunday-slides">Sunday Slides</a> with Live Scripture Listener &amp; optional live captions—free forever for small churches, even without a subscription</li>
               <li>Optional sermon podcast (Spotify &amp; Apple) &amp; weekly devotionals at no extra cost</li>
               <li>Monthly church council summary of delivered work</li>
               <li>Zero Sunday Sermon Media logos, watermarks, or end cards</li>
@@ -1764,7 +1853,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
               <li>Cleaned sermon audio, full trimmed sermon &amp; custom thumbnail</li>
               <li>4–8 weekly captioned shorts with ready-to-copy Scripture captions</li>
               <li>Custom church website, sermon podcast, weekly devotionals &amp; monthly council summary</li>
-              <li>Sunday Slides with Live Scripture Listener &amp; optional live captions</li>
+              <li><a href="#sunday-slides">Sunday Slides</a> with Live Scripture Listener &amp; optional live captions—free forever for small churches, even without a subscription</li>
               <li>First month free, no setup fee, no contract, cancel anytime</li>
               <li>Want a different clip or recut? Reply to the delivery email and we fix it free</li>
             </ul>
@@ -1915,6 +2004,10 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
             <summary>How do churches pay after the free first month?</summary>
             <p>Payment is online only—your church pays by debit or credit card through a simple Square invoice or PayPal invoice. No setup fee and no contract; cancel anytime.</p>
           </details>
+          <details class="faq-item">
+            <summary>Is Sunday Slides really free forever?</summary>
+            <p>Yes. Sunday Slides is $0 and free forever for small churches, even if you never subscribe. There are no watermarks and no per-PC fees. It runs right in any browser with nothing to install, and includes Live Scripture Listener and optional live captions. <a href="#sunday-slides">Get free Sunday Slides →</a></p>
+          </details>
         </div>
 
         <p style="margin-top:20px;font-size:0.96rem;">
@@ -1943,11 +2036,12 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
 
         <div>
           <h3>Explore Our Services</h3>
-          <p style="color:#C6D0DC;font-size:0.95rem;">Every plan includes all three—plus Sunday Slides and a monthly council summary.</p>
+          <p style="color:#C6D0DC;font-size:0.95rem;">Every plan includes all three—plus a monthly council summary. <a href="#sunday-slides">Sunday Slides is free forever for small churches.</a></p>
           <ul style="list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px;font-size:0.96rem;">
             <li><a href="/sermon-clips-for-small-churches.html">Sermon Clips for Small Churches →</a></li>
             <li><a href="/small-church-websites.html">Small Church Websites →</a></li>
             <li><a href="/sermon-audio-cleanup-and-video-editing.html">Sermon Audio Cleanup &amp; Video Editing →</a></li>
+            <li><a href="#sunday-slides">Sunday Slides — Free Forever for Small Churches →</a></li>
             <li><a href="/free-slides/">Free 12-Slide Church Presentation Pack →</a></li>
             <li><a href="/order/">Order This Week’s Sermon →</a></li>
           </ul>
@@ -1960,6 +2054,7 @@ src="https://www.facebook.com/tr?id=2093311774703825&ev=PageView&noscript=1"
         <a href="/sermon-clips-for-small-churches.html">Sermon Clips</a>
         <a href="/small-church-websites.html">Church Websites</a>
         <a href="/sermon-audio-cleanup-and-video-editing.html">Audio Cleanup &amp; Video Editing</a>
+        <a href="#sunday-slides">Free Sunday Slides</a>
         <a href="/free-slides/">Free Slides</a>
       </div>
 

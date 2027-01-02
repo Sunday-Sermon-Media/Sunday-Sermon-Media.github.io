@@ -363,6 +363,7 @@
       return res.json().catch(function () { return {}; }).then(function (j) {
         if (!res.ok || j.success === false) throw new Error(j.message || "Submission failed");
         leadSubmitted = true;
+        try { if (typeof fbq === 'function') { fbq('track', 'Lead'); } } catch (trackingError) {}
         sessionLogged = true;
         transcript.push({ id: "custom", question: message, button: "custom message", at: nowIso() });
         form.hidden = true;

@@ -17,7 +17,7 @@
       id: "q2",
       button: "What's included?",
       question: "What does our church get?",
-      answer: "Each week you get your full sermon video with a custom thumbnail, plus 4–8 captioned vertical shorts with cleaned audio. Every short comes with a ready-to-copy post caption and Scripture reference. Both rates also include a simple church website and a sermon podcast on Spotify and Apple Podcasts at no extra cost. Sunday Slides is separate: it is $0 and free forever for small churches, even without a subscription. There are no watermarks or per-PC fees, and it runs in any browser with nothing to install. It includes Live Scripture Listener and optional live captions. Email gospelsharepackage@gmail.com with your church name and I’ll send you free access."
+      answer: "Each week you get your full sermon video with a custom thumbnail, plus 4–8 captioned vertical shorts with cleaned audio. Every short comes with a ready-to-copy post caption and Scripture reference. Both rates also include a simple church website and a sermon podcast on Spotify and Apple Podcasts at no extra cost. Sunday Slides is separate: it is $0 and free forever for small churches, even without a subscription. There are no watermarks or per-PC fees, and it runs in any browser with nothing to install. It includes Live Scripture Listener and optional live captions. You can open it right now—no email, no login, and no credit card needed. If you’d like hands-off weekly sermon clips too, they’re $40/month for small churches or $80/month at the standard rate, with your first month free and no contract."
     },
     {
       id: "q3",
@@ -247,6 +247,19 @@
     });
     addBubble("visitor", "You", item.question);
     addBubble("will", "Will", item.answer);
+    if (item.id === "q2") {
+      var slidesParagraph = el("p");
+      var slidesLink = el("a", "", "Open Sunday Slides Free →");
+      slidesLink.href = "https://sunday-slides.apps.grok.bot/";
+      slidesLink.target = "_blank";
+      slidesLink.rel = "noopener";
+      slidesLink.style.color = "#8C3B30";
+      slidesLink.style.fontWeight = "700";
+      slidesLink.style.textDecoration = "underline";
+      slidesParagraph.appendChild(slidesLink);
+      thread.lastElementChild.appendChild(slidesParagraph);
+      scrollThread();
+    }
   }
 
   function setOpen(next) {
